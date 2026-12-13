@@ -1,11 +1,11 @@
 // ============================================================
 //  Hotel Management System
-// ============================================================[
+// ============================================================
 #include <iostream>
 #include <fstream>
 #include <string>
 #include <iomanip>
-#include <limits>
+#include <limits> 
 #include <stdexcept>
 using namespace std;
 
